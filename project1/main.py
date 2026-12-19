@@ -42,7 +42,7 @@ def main():
             mask = canvas.any(axis=2)
             img[mask] = canvas[mask]
 
-            if not show(img):
+            if show(img) == ord("q"):
                 break
 
 

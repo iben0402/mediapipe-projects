@@ -8,7 +8,7 @@ def main():
             result = detector.detect(img)
             draw_pose(img, result)
 
-            if not show(img):
+            if show(img) == ord("q"):
                 break
 
 

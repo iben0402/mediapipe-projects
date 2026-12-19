@@ -39,4 +39,5 @@ class Camera:
 def show(img, title="Image"):
     """Wyświetla klatkę. Zwraca False, gdy wciśnięto `q`."""
     cv2.imshow(title, img)
-    return cv2.waitKey(1) & 0xFF != ord("q")
+    return cv2.waitKey(1) & 0xFF
+

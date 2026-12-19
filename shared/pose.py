@@ -3,11 +3,18 @@ from pathlib import Path
 
 import cv2
 import mediapipe as mp
+import math
 from mediapipe.tasks.python import vision
 from mediapipe.tasks.python.core.base_options import BaseOptions
 
 MODEL_PATH = Path(__file__).parent / "pose_landmarker.task"
 
+def count_angle(a, b, c):
+    """Angle on point b, in (0, 180) degrees"""
+    ba = math.atan2(a[1] - b[1], a[0] - b[0])
+    bc = math.atan2(c[1] - b[1], c[0] - b[0])
+    deg = abs(math.degrees(ba - bc))
+    return 360 - deg if deg > 180 else deg
 
 class PoseDetector:
     def __init__(self, num_poses=1):
