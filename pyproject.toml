@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mediapipe-projects"
+version = "0.1.0"
+dependencies = ["mediapipe>=1.5", "opencv-contrib-python"]
+
+[tool.setuptools]
+packages = ["shared"]
