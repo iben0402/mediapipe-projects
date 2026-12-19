@@ -9,6 +9,7 @@ Small computer vision experiments with a webcam, built in Python with [MediaPipe
 | ☝️ [Air Drawing](project1) | Draw on the screen by moving your index finger in the air | Hand |
 | 💪 [Elbow Angle Tracker](project2) | Shows the angle of your elbow live as you bend your arm | Body |
 | 🏋️ [Bicep Curl Counter](project3) | Counts your reps and sets while you do bicep curls | Body |
+| 🔢 [Exercise Rep Counter](exercise_rep_counter) | Counts reps and sets for bicep curls, squats and sit-ups | Body |
 
 Each project has its own README with the controls and an explanation of how it works.
 
@@ -42,6 +43,7 @@ shared/
 project1/      Air Drawing
 project2/      Elbow Angle Tracker
 project3/      Bicep Curl Counter
+exercise_rep_counter/  Exercise Rep Counter
 default_loop.py  starting template for a new project
 ```
 
